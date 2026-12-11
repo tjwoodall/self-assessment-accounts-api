@@ -95,6 +95,7 @@
               "maximum": 99999999999.99,
               "example": 684.25
             }
+            
           },
           "additionalProperties": false,
           "required": [
