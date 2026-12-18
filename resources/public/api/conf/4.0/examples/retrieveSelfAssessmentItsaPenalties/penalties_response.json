@@ -13,6 +13,8 @@
       "regimeThreshold": 4,
       "penaltyChargeAmount": 0
       
+      ,"penaltyChargeInformalStandover": true
+      
     },
     "details": [
       {
@@ -87,6 +89,8 @@
         "penaltyStatus": "accruing",
         "penaltyAmountAccruing": 4018,
         
+          "accrualsPaused": true,
+        
         "penaltyAmountPosted": 1045.1,
         "penaltyAmountPaid": 4507.2,
         "penaltyAmountOutstanding": 7014.84,
@@ -109,9 +113,14 @@
         ],
         "principalChargeDocNumber": "123456789012",
         
+        "chargeClassification": "enquiry-amendment",
+        
         "principalChargeBillingFrom": "2024-07-01",
         "principalChargeBillingTo": "2024-09-30",
         "principalChargeDueDate": "2024-11-07",
+        
+        "parentChargeInformalStandover": true,
+        "penaltyChargeInformalStandover": true,
         
         "principalChargeLatestClearing": "2025-02-15",
         "timeToPay": [
@@ -120,6 +129,17 @@
             "endDate": "2025-06-15"
           }
         ]
+        
+        ,"timeToPayForPenaltyCharges": {
+          "penaltyChargeIndicator": true,
+          "startDate": "2024-12-15",
+          "endDate": "2025-06-15"
+        },
+        "timeToPayForParentCharges": {
+          "parentChargeIndicator": true,
+          "startDate": "2024-12-15",
+          "endDate": "2025-06-15"
+        }
         
       }
     ]
